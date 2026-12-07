@@ -2,7 +2,6 @@
 
 Predicting which telecom customers are likely to leave, using exploratory data analysis, machine learning models, and a small Streamlit web app.
 
-![App screenshot](screenshot.png)
 
 ## Dataset
 
